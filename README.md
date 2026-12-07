@@ -1,1 +1,1 @@
-# j972.github.io
+# j972 의 github io 이게 뭐니
